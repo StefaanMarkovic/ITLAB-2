@@ -1,0 +1,68 @@
+C:\Users\Jovana\RiderProjects\CoursesApplication\CoursesApplication.Service\bin\Debug\net9.0\CoursesApplication.Service.deps.json
+C:\Users\Jovana\RiderProjects\CoursesApplication\CoursesApplication.Service\bin\Debug\net9.0\CoursesApplication.Service.dll
+C:\Users\Jovana\RiderProjects\CoursesApplication\CoursesApplication.Service\bin\Debug\net9.0\CoursesApplication.Service.pdb
+C:\Users\Jovana\RiderProjects\CoursesApplication\CoursesApplication.Service\bin\Debug\net9.0\CoursesApplication.Domain.dll
+C:\Users\Jovana\RiderProjects\CoursesApplication\CoursesApplication.Service\bin\Debug\net9.0\CoursesApplication.Repository.dll
+C:\Users\Jovana\RiderProjects\CoursesApplication\CoursesApplication.Service\bin\Debug\net9.0\CoursesApplication.Domain.pdb
+C:\Users\Jovana\RiderProjects\CoursesApplication\CoursesApplication.Service\bin\Debug\net9.0\CoursesApplication.Repository.pdb
+C:\Users\Jovana\RiderProjects\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\CoursesApplication.Service.csproj.AssemblyReference.cache
+C:\Users\Jovana\RiderProjects\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\CoursesApplication.Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jovana\RiderProjects\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\CoursesApplication.Service.AssemblyInfoInputs.cache
+C:\Users\Jovana\RiderProjects\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\CoursesApplication.Service.AssemblyInfo.cs
+C:\Users\Jovana\RiderProjects\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\CoursesApplication.Service.csproj.CoreCompileInputs.cache
+C:\Users\Jovana\RiderProjects\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\CoursesA.9D18A633.Up2Date
+C:\Users\Jovana\RiderProjects\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\CoursesApplication.Service.dll
+C:\Users\Jovana\RiderProjects\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\refint\CoursesApplication.Service.dll
+C:\Users\Jovana\RiderProjects\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\CoursesApplication.Service.pdb
+C:\Users\Jovana\RiderProjects\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\ref\CoursesApplication.Service.dll
+C:\Users\Jovana\Downloads\CoursesApplication\CoursesApplication\CoursesApplication.Service\bin\Debug\net9.0\CoursesApplication.Service.deps.json
+C:\Users\Jovana\Downloads\CoursesApplication\CoursesApplication\CoursesApplication.Service\bin\Debug\net9.0\CoursesApplication.Service.dll
+C:\Users\Jovana\Downloads\CoursesApplication\CoursesApplication\CoursesApplication.Service\bin\Debug\net9.0\CoursesApplication.Service.pdb
+C:\Users\Jovana\Downloads\CoursesApplication\CoursesApplication\CoursesApplication.Service\bin\Debug\net9.0\CoursesApplication.Domain.dll
+C:\Users\Jovana\Downloads\CoursesApplication\CoursesApplication\CoursesApplication.Service\bin\Debug\net9.0\CoursesApplication.Repository.dll
+C:\Users\Jovana\Downloads\CoursesApplication\CoursesApplication\CoursesApplication.Service\bin\Debug\net9.0\CoursesApplication.Domain.pdb
+C:\Users\Jovana\Downloads\CoursesApplication\CoursesApplication\CoursesApplication.Service\bin\Debug\net9.0\CoursesApplication.Repository.pdb
+C:\Users\Jovana\Downloads\CoursesApplication\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\CoursesApplication.Service.csproj.AssemblyReference.cache
+C:\Users\Jovana\Downloads\CoursesApplication\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\CoursesApplication.Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jovana\Downloads\CoursesApplication\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\CoursesApplication.Service.AssemblyInfoInputs.cache
+C:\Users\Jovana\Downloads\CoursesApplication\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\CoursesApplication.Service.AssemblyInfo.cs
+C:\Users\Jovana\Downloads\CoursesApplication\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\CoursesApplication.Service.csproj.CoreCompileInputs.cache
+C:\Users\Jovana\Downloads\CoursesApplication\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\CoursesA.9D18A633.Up2Date
+C:\Users\Jovana\Downloads\CoursesApplication\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\CoursesApplication.Service.dll
+C:\Users\Jovana\Downloads\CoursesApplication\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\refint\CoursesApplication.Service.dll
+C:\Users\Jovana\Downloads\CoursesApplication\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\CoursesApplication.Service.pdb
+C:\Users\Jovana\Downloads\CoursesApplication\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\ref\CoursesApplication.Service.dll
+C:\Users\Jovana\Desktop\CoursesApplication\CoursesApplication\CoursesApplication.Service\bin\Debug\net9.0\CoursesApplication.Service.deps.json
+C:\Users\Jovana\Desktop\CoursesApplication\CoursesApplication\CoursesApplication.Service\bin\Debug\net9.0\CoursesApplication.Service.dll
+C:\Users\Jovana\Desktop\CoursesApplication\CoursesApplication\CoursesApplication.Service\bin\Debug\net9.0\CoursesApplication.Service.pdb
+C:\Users\Jovana\Desktop\CoursesApplication\CoursesApplication\CoursesApplication.Service\bin\Debug\net9.0\CoursesApplication.Domain.dll
+C:\Users\Jovana\Desktop\CoursesApplication\CoursesApplication\CoursesApplication.Service\bin\Debug\net9.0\CoursesApplication.Repository.dll
+C:\Users\Jovana\Desktop\CoursesApplication\CoursesApplication\CoursesApplication.Service\bin\Debug\net9.0\CoursesApplication.Domain.pdb
+C:\Users\Jovana\Desktop\CoursesApplication\CoursesApplication\CoursesApplication.Service\bin\Debug\net9.0\CoursesApplication.Repository.pdb
+C:\Users\Jovana\Desktop\CoursesApplication\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\CoursesApplication.Service.csproj.AssemblyReference.cache
+C:\Users\Jovana\Desktop\CoursesApplication\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\CoursesApplication.Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jovana\Desktop\CoursesApplication\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\CoursesApplication.Service.AssemblyInfoInputs.cache
+C:\Users\Jovana\Desktop\CoursesApplication\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\CoursesApplication.Service.AssemblyInfo.cs
+C:\Users\Jovana\Desktop\CoursesApplication\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\CoursesApplication.Service.csproj.CoreCompileInputs.cache
+C:\Users\Jovana\Desktop\CoursesApplication\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\CoursesA.9D18A633.Up2Date
+C:\Users\Jovana\Desktop\CoursesApplication\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\CoursesApplication.Service.dll
+C:\Users\Jovana\Desktop\CoursesApplication\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\refint\CoursesApplication.Service.dll
+C:\Users\Jovana\Desktop\CoursesApplication\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\CoursesApplication.Service.pdb
+C:\Users\Jovana\Desktop\CoursesApplication\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\ref\CoursesApplication.Service.dll
+C:\Users\Stefan\Desktop\CoursesApplication (2)\CoursesApplication\CoursesApplication\CoursesApplication.Service\bin\Debug\net9.0\CoursesApplication.Service.deps.json
+C:\Users\Stefan\Desktop\CoursesApplication (2)\CoursesApplication\CoursesApplication\CoursesApplication.Service\bin\Debug\net9.0\CoursesApplication.Service.dll
+C:\Users\Stefan\Desktop\CoursesApplication (2)\CoursesApplication\CoursesApplication\CoursesApplication.Service\bin\Debug\net9.0\CoursesApplication.Service.pdb
+C:\Users\Stefan\Desktop\CoursesApplication (2)\CoursesApplication\CoursesApplication\CoursesApplication.Service\bin\Debug\net9.0\CoursesApplication.Domain.dll
+C:\Users\Stefan\Desktop\CoursesApplication (2)\CoursesApplication\CoursesApplication\CoursesApplication.Service\bin\Debug\net9.0\CoursesApplication.Repository.dll
+C:\Users\Stefan\Desktop\CoursesApplication (2)\CoursesApplication\CoursesApplication\CoursesApplication.Service\bin\Debug\net9.0\CoursesApplication.Domain.pdb
+C:\Users\Stefan\Desktop\CoursesApplication (2)\CoursesApplication\CoursesApplication\CoursesApplication.Service\bin\Debug\net9.0\CoursesApplication.Repository.pdb
+C:\Users\Stefan\Desktop\CoursesApplication (2)\CoursesApplication\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\CoursesApplication.Service.csproj.AssemblyReference.cache
+C:\Users\Stefan\Desktop\CoursesApplication (2)\CoursesApplication\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\CoursesApplication.Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Stefan\Desktop\CoursesApplication (2)\CoursesApplication\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\CoursesApplication.Service.AssemblyInfoInputs.cache
+C:\Users\Stefan\Desktop\CoursesApplication (2)\CoursesApplication\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\CoursesApplication.Service.AssemblyInfo.cs
+C:\Users\Stefan\Desktop\CoursesApplication (2)\CoursesApplication\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\CoursesApplication.Service.csproj.CoreCompileInputs.cache
+C:\Users\Stefan\Desktop\CoursesApplication (2)\CoursesApplication\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\CoursesA.9D18A633.Up2Date
+C:\Users\Stefan\Desktop\CoursesApplication (2)\CoursesApplication\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\CoursesApplication.Service.dll
+C:\Users\Stefan\Desktop\CoursesApplication (2)\CoursesApplication\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\refint\CoursesApplication.Service.dll
+C:\Users\Stefan\Desktop\CoursesApplication (2)\CoursesApplication\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\CoursesApplication.Service.pdb
+C:\Users\Stefan\Desktop\CoursesApplication (2)\CoursesApplication\CoursesApplication\CoursesApplication.Service\obj\Debug\net9.0\ref\CoursesApplication.Service.dll
